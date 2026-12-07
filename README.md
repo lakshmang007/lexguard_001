@@ -2,7 +2,7 @@
 
 **See the risky sentence before you sign.** LEXGUARD checks offer letters, quotations, ticket terms and online policies clause by clause. For every flagged clause it shows the exact sentence, a risk level, a plain-language reason, a question to ask before signing, and safer wording to suggest instead.
 
-Team Root Coders (Shiva Kumar, Lavanya, Madhu S, Lakshman G) · AI/ML
+By Lakshman G · AI/ML
 
 > A review aid, not legal advice. The demo uses synthetic documents only, with no real personal data.
 
@@ -107,7 +107,7 @@ The first command runs the synthetic samples against the targets in our solution
 | Flags that quote their source sentence | 100% | **100%** |
 | Processing time, 2-page document | < 10 s | **~20 ms** |
 
-These samples were written by the same team that wrote the rules, so they are a sanity check, not proof. The public datasets below are the honest test.
+These samples were written by the same person who wrote the rules, so they are a sanity check, not proof. The public datasets below are the honest test.
 
 ### Results on public data: LexGLUE UNFAIR-ToS, held-out test split (1,607 sentences)
 
@@ -161,7 +161,7 @@ tools/             sync_extension.py (copies shared files into extension/, draws
 
 ## AI disclosure
 
-Claude (Anthropic) helped plan the solution note and generated this prototype's code, rules and synthetic samples. The team reviews, tests and extends it.
+Claude (Anthropic) helped plan the solution note and generated this prototype's code, rules and synthetic samples. The author reviews, tests and extends it.
 
 ## Licence
 
