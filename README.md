@@ -2,7 +2,7 @@
 
 **See the risky sentence before you sign.** LEXGUARD checks offer letters, quotations, ticket terms and online policies clause by clause. For every flagged clause it shows the exact sentence, a risk level, a plain-language reason, a question to ask before signing, and safer wording to suggest instead.
 
-Team Root Coders (Shiva Kumar, Lavanya, Madhu S, Lakshman G) · HACKNOVA-26 (ANVESHANA-26) · AI/ML
+Team Root Coders (Shiva Kumar, Lavanya, Madhu S, Lakshman G) · AI/ML
 
 > A review aid, not legal advice. The demo uses synthetic documents only, with no real personal data.
 
@@ -165,7 +165,7 @@ Claude (Anthropic) helped plan the solution note and generated this prototype's 
 
 ## Licence
 
-The code is for the HACKNOVA-26 submission. The datasets keep their own CC BY 4.0 licences; see `datasets/README.md`.
+The datasets keep their own CC BY 4.0 licences; see `datasets/README.md`.
 
 ## Third-party code
 
